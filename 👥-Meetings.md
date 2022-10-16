@@ -2,7 +2,7 @@
 
 _Duration: 2h (14:30-16:30)_
 
-### Table of contents
+#### Table of contents
 ```
 1. Distribution of responsibilities
 2. Regular meeting times
