@@ -21,3 +21,4 @@ _to be specified_<br>
 
 📄 [**Pilgrimfy**: Lab statement.](https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/tree/main/resources/documents/IngSw2_Pilgrimfy_WorkAssignment.pdf)<br>
 <br>
+🔗 [History of changes to the Wiki pages](https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/wiki/_history)
