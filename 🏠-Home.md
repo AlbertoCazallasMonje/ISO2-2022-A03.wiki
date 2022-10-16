@@ -1,10 +1,10 @@
-**Welcome to our Wiki page!**
+# Welcome!
 
 The following pages will specify the working methodology used to fulfill the given work assignment.
 <br>
 <br>
 
-# Team
+## Team
 
 Our team consists of three people.
 
@@ -13,11 +13,11 @@ Our team consists of three people.
 👤 [Alejandro Durán De La Morena](mailto:Alejandro.Duran@alu.uclm.es)<br>
 <br>
 
-# Development Tools
+## Development Tools
 _to be specified_<br>
 <br>
 
-# References
+## References
 
 📄 [**Pilgrimfy**: Lab statement.](https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/tree/main/resources/documents/IngSw2_Pilgrimfy_WorkAssignment.pdf)<br>
 <br>
