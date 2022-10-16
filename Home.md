@@ -1,10 +1,9 @@
-# Welcome!
+**Welcome to the Wiki page of our team project!**
 
-The following pages will specify the working methodology used to fulfill the given work assignment.
-<br>
+The following pages will specify the working methodology used to fulfill the given work assignment.<br>
 <br>
 
-## Team
+## The Team
 
 Our team consists of three people.
 
@@ -12,6 +11,7 @@ Our team consists of three people.
 👤 [Marvin Schmidt](mailto:Marvin.Schmidt@alu.uclm.es)<br>
 👤 [Alejandro Durán De La Morena](mailto:Alejandro.Duran@alu.uclm.es)<br>
 <br>
+
 
 ## Development Tools
 _to be specified_<br>
