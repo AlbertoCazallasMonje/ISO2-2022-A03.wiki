@@ -70,3 +70,27 @@ A: (not yet answered)
 **Attendance protocol**<br>
 <br>
 Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena.
+
+---
+---
+
+## Meeting #2 - 20/10/2022
+
+_Duration: (18:00-)_
+
+**Table of contents**<br>
+```
+1. Discussion of Questionnaire questions
+2. Assessment of recommended tasks
+3. Drafting functional requirements
+4. Individual home assignments 
+5. Lecturer questions
+6. Attendance protocol
+```
+
+---
+
+**Discussion of Questionnaire questions**<br>
+
+
+---
