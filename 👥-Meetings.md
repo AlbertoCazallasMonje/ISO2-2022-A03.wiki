@@ -62,7 +62,7 @@ A: refer to the questions in meeting two.
 
 ```
 Q: Can you provide us the mySQL server?
-A: (not yet answered)
+A: An actual server is not needed for this practice. We just assume that we have one and include it in the diagrams and plans we'll be making.
 ```
 
 ---
@@ -169,6 +169,70 @@ A: Hard to say, as it's up for interpretation and depends a lot on what is neede
 Just like during the past week, we decided to assign individual assignments to each group member during this week, as well. 
 
 Since a lot of our work will be determined by the answers to our questions, we've decided to use our team chat to agree on a set of tasks until the end of the week. They will be assigned as GitHub issues by the team leader once we've agreed on them, in order to ensure the presence of a set of tasks.
+
+---
+
+**Attendance protocol**<br>
+<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena.
+
+
+## Meeting #3 - 27/10/2022
+
+_Duration: 30m (13:00-13:30)_
+
+**Table of contents**<br>
+```
+1. General Notes
+2. Discussion about the UDP plan
+3. Inclusion of a new team member
+4. Lecturer Questions
+5. Attendance Protocol
+```
+
+---
+
+**General Notes**<br>
+Due to a lot of courses being cancelled within the week of Santa Tecla, we decided to hold the meeting using Teams again. 
+
+---
+
+**Discussion about the UDP plan**<br>
+As an individual task for each of our team members, we've agreed to prepare a UDP plan according to the examples from class for our Pilgrimfy task. We've discussed our results of this task and prepared a set of questions for our lecturer regarding specific design decisions. The lecturer questions can be found in the upcoming chapter `Lecturer Questions`.
+
+
+---
+
+**Inclusion of a new team member**<br>
+On Wednesday, the 26th of october, we've received an email from our lecturer regarding the possible addition of a fourth team member. Since the subject of Software Management 2 is heavily focussed on organization and therefore team-driven, we discussed how we would be able to handle a new addition to the team. We concluded that, in general, we would be open to a new addition, however we would want to arrange a meeting of five people (including our lecturer and the new team member) first. If communication remains good, we would happily accept a new team member. 
+
+Furthermore, the organization efforts involved in incorporating a new member should pose an interesting challenge. Since this is a commom occurrance in a realistic work environment, it'd be good to know how to handle a situation like this as best as possible. With a group of four people, we would also be able to build work groups in two pairs of two.
+
+---
+
+
+**Lecturer Questions**<br>
+
+```
+Q: Regarding the UDP plan, how many "tables" should we be making? 
+   Should it be two tables, just like the "Server/Client" approach 
+   or three tables for each of the different apps (Owners App/
+   Business Owners App/Pilgrims App)?
+A: (no answer yet)
+```
+
+```
+Q: Should we be adjusting the times within our UDP plan to fit 
+   the project within the timeframe of our semester? Should it, 
+   at least according to our plan, be done at the end of the semester?
+A: (no answer yet)
+```
+
+```
+Q: On which time and date would we have the opportunity to arrange 
+   a meeting of five people discussing the addition of a new team member?
+A: (no answer yet)
+```
 
 ---
 
