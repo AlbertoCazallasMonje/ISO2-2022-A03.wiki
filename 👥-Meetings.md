@@ -239,3 +239,65 @@ A: (no answer yet)
 **Attendance protocol**<br>
 <br>
 Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena.
+
+## Meeting #4 - 03/11/2022
+
+**Discussed Contents within this session**<br>
+```
+1. Inclusion of new team member
+2. Discuss about UDP plannification.
+3. First approach to Maven. 
+4. Tasks for Next Week
+5. Questions for next week
+```
+
+---
+
+**Notice**<br>
+These meeting notes were provided by our team teader, Alberto Cazallas Monje, instead of the secretary, due to sickness.
+
+---
+
+**Description of the meeting**<br>
+We have shown Alejandro all the parts of our GitHub and specially Issues and Wiki.
+
+We have also discussed if the team should have a different schedule for the meetings as we have a new member, but Alejandro has told us that all is OK, so no changes will be done. 
+
+Team distribution has also been discussed, as at the begging we were struggling about how to make the team work as paired as possible (taking into account that we were only three) now our now our conclusion was that working in pairs should be something that we should follow during the development of the project. In addition, we talked about the possibility of a distribution of the work based in our "comfort zone", but also doing some rotations on the UDP tasks, so this is something that will be discussed in the future once the planification is coming into a final version where we could start working on the iterations.
+
+
+We have decided to start working on the selection of the different Use Cases to develop during the project. We have decided that we will discuss it in our personal chat. 
+
+We have also talked about Maven and that we should obtain more information about it. This should be done by next Thursday. **It would be also interesting to add a link to the version that we finally choose, so it's also registered in the GitHub**.
+
+---
+
+
+**Lecturer Questions**<br>
+
+```
+Q: Ask Isamel how to Plan our UDP - Rotations on Roles (Roles on RADIT) 
+   and Pairs would be good or a problematic thing instead? 
+A: (no answer yet)
+```
+
+```
+Q: Should we use the Monolithic UDP Plan for all the three applications 
+   or use the Clien-Server approach instead? 
+A: (no answer yet)
+```
+
+---
+
+**Individual Home Assignments**<br>
+```
+- Search information about how Maven works: Alberto y Alejandro G.
+- Propose the Use Cases to implement: Alejandro D. 
+- Update the Github Wiki: Marvin. 
+```
+
+---
+
+**Attendance protocol**<br>
+<br>
+Alberto Cazallas Monje, Alejandro Durán De La Morena, Alejandro García Chacón
