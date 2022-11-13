@@ -301,3 +301,86 @@ A: (no answer yet)
 **Attendance protocol**<br>
 <br>
 Alberto Cazallas Monje, Alejandro Durán De La Morena, Alejandro García Chacón
+
+## Meeting #5 + #5.1 - 10/11/2022 + 11/11/2022
+
+_Duration of regular meeting: 1h (18:00-19:00)_<br>
+_Duration of extension meeting: 1h (18:30-19:30)_
+
+**Table of contents**<br>
+```
+1. Discussion of course contents
+2. Distribution of individual tasks
+3. Inclusion of new team member
+4. Changes to team coordination
+5. Changes to regular meeting times
+6. Annotations
+7. Attendance Protocol
+```
+
+---
+
+**Discussion of course contents**<br>
+<br>
+During our regular meeting on Thursday, we reviewed the new information given during this week's courses. Within this, a general assessment of the quality control characteristics was made. As discussed down below in the individual tasks, we've agreed to create a section that discusses the three ideal quality control characteristics to focus on.
+
+Since Marvin was not able to attend the courses, as well as the meetings in the past week due to illness, the course contents were also rehearsed to fill out information gaps for our team members.
+
+---
+
+**Distribution of individual tasks**<br>
+* Creation of UDP plan according to new information, as well as group member additions.
+    * Use 10 function requirements
+    * Use Server-Client-Client architecture
+    * To be done by every team member - Discussion of the results and election of best result during the next meeting
+    * Formatting of the finalized plan as markdown within Iteration 0 of the project wiki
+* Creation of a general use case diagram
+    * Task to be done after the next meeting, in which we'll be agreeing on out finalized UDP plan
+* Written section discussing the optimal quality control characteristics for our project
+    * **exactly** three quality control characteristics with **at least** one sub-characteristic each
+    * appropriate selection of characteristics (it needs to make sense to pick exactly these) is important and the main focus of this task
+* PDF specifying versioning conventions in the project
+* PDF explaining how to maintain the GitHub project (file name conventions, etc.)
+
+The tasks were agreed on during the regular meeting and are subject to change due to the newly introduced team members.
+
+---
+
+**Inclusion of new team member**<br>
+<br>
+Within this week, we've welcomed our fifth team member into this project, Andrés Castellanos Cantos. Since he has already completed the team project part of this course successfully, we'll be able to make use of his experience during our project, as well.
+
+Since Andrés wasn't able to attend the regular meeting time (see `Changes to regular meeting times` down below), we've held our extension meeting using Teams for our meeting.
+
+---
+
+**Changes to team coordination**<br>
+<br>
+According to the afforementioned experience Andrés has from the previous team project, we've taken his suggestion to change up the way we work as a group. From now on, we'll be focussing heavier on conpleting the tasks **during** our team meetings, instead of during individual personal tasks. This way, we'll be able to focus on decision making as a group. 
+
+---
+
+**Changes to regular meeting times**<br>
+<br>
+Due to newly introduced time constraints, we've decided to adjust our regular meeting times. Going forward, we'll be using the following fixed scheduling. The time and date on which we'll be holding our extension meeting has not been found yet.
+
+|                        |          |             |
+|------------------------|----------|-------------|
+| Regular Meeting Time   | Wednesday | 18:30 - Open End |
+| Extension Meeting Time | -   | - |
+
+---
+
+**Annotations**<br>
+<br>
+As Andrés has found, there seems to be a hand-in date for our project on the 25th of november in CampusVirtual. Due to lacking explanations regarding this, we'll be cautiously taking this into account and hold the necessary meetings, if needed, to finish the task on time.
+
+On another note, the team has been informed of a planned absense by Marvin on Thursday and Friday of the next week.
+
+---
+
+**Attendance protocol**<br>
+<br>
+Regular Meeting: Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón<br>
+Regular Meeting: Alberto Cazallas Monje, Marvin Schmidt, Alejandro García Chacón, Andrés Castellanos Cantos
+<br>
