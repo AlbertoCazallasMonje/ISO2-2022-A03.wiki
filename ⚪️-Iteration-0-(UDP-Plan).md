@@ -18,7 +18,7 @@ The development team consists of five workers:
 * Alejandro García Chacón
 * Andrés Castellanos Cantos
 
-Each member of the team disposes of the **same set of skills** and the **same salary**. The work assignments will be carried out in two teams. We decided on creating two teams instead of just one due to the team-driven nature of this project. By doing this, we avoid that one person has to work on their own.
+Each member of the team disposes of the **same set of skills** and the **same salary of 50€ per hour**. The work assignments will be carried out in two teams. We decided on creating two teams instead of just one due to the team-driven nature of this project. By doing this, we avoid that one person has to work on their own.
 
 | Team | Members |
 |------|---------------------------|
@@ -80,7 +80,7 @@ We define a general use case diagram for each of the system's components (refer 
 #### 6.1 Server Application
 
 <div align="left">
-    <img src="https://raw.githubusercontent.com/AlbertoCazallasMonje/ISO2-2022-A03/main/resources/images/wiki_assets/uc_diagram/UC_pt1.jpg" alt="General Use Case Diagram. Part 1." style="border: 2px solid #000; max-height:50px;">
+    <img src="https://raw.githubusercontent.com/AlbertoCazallasMonje/ISO2-2022-A03/main/resources/images/wiki_assets/uc_diagram/UC_pt1.jpg" alt="General Use Case Diagram. Part 1." style="border: 2px solid #000; max-height:500px;">
 </div>
 
 
@@ -148,17 +148,34 @@ Based on the descriptions of each functional requirement to be completed in each
 #### 7.5 Calendar
 
 <div align="left">
-    <img src="https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/blob/main/resources/images/wiki_assets/time_planning/HISTORY.jpg?raw=true" alt="Time Estimation, Calendar, Legend" style="border: 2px solid #000; max-height:60px;">
+    <img src="https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/blob/main/resources/images/wiki_assets/time_planning/HISTORY.jpg?raw=true" alt="Time Estimation, Calendar, Legend" style="border: 2px solid #000; max-height:80px;">
 </div>
 
 <div align="left">
-    <img src="https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/blob/main/resources/images/wiki_assets/time_planning/NOV.jpg?raw=true" alt="Time Estimation, Calendar, Legend" style="border: 2px solid #000; max-height:600px;">
+    <img src="https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/blob/main/resources/images/wiki_assets/time_planning/NOV.jpg?raw=true" alt="Time Estimation, Calendar, Legend" style="border: 2px solid #000; max-height:800px;">
 </div>
 
 <div align="left">
-    <img src="https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/blob/main/resources/images/wiki_assets/time_planning/DECEMBER.jpg?raw=true" alt="Time Estimation, Calendar, Legend" style="border: 2px solid #000; max-height:600px;">
+    <img src="https://github.com/AlbertoCazallasMonje/ISO2-2022-A03/blob/main/resources/images/wiki_assets/time_planning/DECEMBER.jpg?raw=true" alt="Time Estimation, Calendar, Legend" style="border: 2px solid #000; max-height:800px;">
 </div>
 
 ## 8 - Cost estimation
 
-## 9 - Annotations
+As defined in section 2, each hour of work time costs 50€. Using the total number of required working hours defined in section 7.4, we can calculate the costs for the execution of each functional requirement, or in this case, iteration:
+
+| Iteration | Total Number of work hours    |  Cost     |
+|-----------|-------------------------------|-----------|
+| 1         | 73                            |  3.650€   |
+| 2         | 69                            |  3.450€   |
+| 3         | 53,4                          |  2.670€   |
+| 4         | 54                            |  2.700€   |
+| 5         | 34,5                          |  1.725€   |
+| 6         | 34,5                          |  1.725€   |
+| 7         | 34,5                          |  1.725€   |
+
+
+Also, we need to consider the costs for the first iteration (**Iteration 0**), as well as the last phase (**Iteration 8**). For this project, we make this following assumption:
+* Iteration 0 : 1.500€
+* Iteration 8 : 1.000€
+
+The total cost of the project amounts to **20.145€**.
