@@ -44,6 +44,17 @@ Each member of the team disposes of the **same set of skills** and the **same sa
 
 ## 4 - Definition of Use Cases
 
+### 4.1 Explanation of functional requirements
+In accordance with the approach suggested by our supervisor, each defined functional requirement is mapped to exactly one use case, in order to keep the plan simple. As mentioned above in section 2, we need to define the concrete functionality before continuing.
+
+* FR.1 - 
+* FR.2 - 
+* FR.3 - 
+* FR.4 - 
+* FR.5 - 
+* FR.6 - 
+* FR.7 - 
+
 ## 5 - Definition of Iterations
 
 ## 6 - General Use Case diagrams
