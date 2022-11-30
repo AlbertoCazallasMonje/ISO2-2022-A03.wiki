@@ -384,3 +384,120 @@ On another note, the team has been informed of a planned absense by Marvin on Th
 Regular Meeting: Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón<br>
 Regular Meeting: Alberto Cazallas Monje, Marvin Schmidt, Alejandro García Chacón, Andrés Castellanos Cantos
 <br>
+
+
+## Meeting #6 - 28/11/2022
+
+_Duration: 2h 30m (17:30-20:00)_
+
+**Table of contents**<br>
+```
+1. Time Management
+2. Group work on Iteration 0
+3. Goals to finish until Wednesday
+4. Reassession of progress
+5. Attendance Protocol
+```
+
+---
+
+**Time Management**<br>
+In regards to the laboratory project, this meeting has been the first one since the 11th of november due to having to prioritize the theoretical project. Within the theoretical project, the team was able to find a good rhythm of collaboration. Therefore, we planned to catch up on the time deficit that has piled up due to the team changes and the project.
+
+We set ourselves the goal to finish iteration 0, and as many iterations as possible within this week, so as to reach a similar state to the other teams. To do this, a timetable of extraordinary meeting times was established. This very date, the 28th of november, was already established as an extraordinary meeting at the time of finishing the theoretical work.
+
+| Meeting # | Date, Time |
+|-----------|------------|
+| Meeting #1 (extraordinary) | Monday, 28/11/22, 17:30-19:30
+| Meeting #2 (regular) | Wednesday, 30/11/22, 18:30-20:30
+| Meeting #3 (extraordinary) | Thursday, 01/12/22, 17:30-19:30
+
+
+---
+
+**Group work on Iteration 0**<br>
+In this session, in accordance to our goal to focus on teamwork, we used most of the time to discuss the critical parts of the UDP plan. Even though this has been the third time to do this task due to the team changes, we've agreed on a final version now. 
+
+Using collaboratory tools, we defined:
+* The functional requirements
+* The system architecture
+* The key points of the development team
+* Use cases and Iterations
+* The outline of the time estimation
+
+[`📄 Collaboratory Notes, Outline of UDP Plan`](https://docs.google.com/document/d/1lLbjVyRB1IjPdQg0oNFUuPPu6w-dPrQ6Fcl_cYkbJok/edit).
+
+[`📄 Collaboratory Notes, Calculations on UDP time estimation`](https://docs.google.com/document/d/1lLbjVyRB1IjPdQg0oNFUuPPu6w-dPrQ6Fcl_cYkbJok/edit).
+
+---
+
+**Goals to finish until Wednesday**<br>
+Some tasks left to finish from this meeting were agreed to be done as individual work, as we've already discussed their contents. So, we agreed to finish the following tasks until the meeting of Wednesday.
+
+* Finalization of the general use case diagram imagery (Andrés)
+* Creation of the time estimation calendar (Alejandro)
+* Documentation and explanations of version management (Alberto & Alex)
+* Documentation of iteration 0 for wiki and creation of meeting log (Marvin)
+
+---
+
+**Reassession of progress**<br>
+We come to the conclusion that our goal is reachable with regards to the current pace.
+
+---
+
+**Attendance protocol**<br>
+<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
+
+
+
+## Meeting #7 - 30/11/2022
+
+_Duration: 2h (18:30-20:30)_
+
+**Table of contents**<br>
+```
+1. Finishing Iteration 0
+2. Open goals
+3. Attendance Protocol
+```
+
+---
+
+**Finishing Iteration 0**<br>
+Within this meeting, we used all available time to finish the contents of iteration 0. Since we defined all organizational parts regarding the work left to carry out in the previous session, we were able to start right away. The different parts of iteration 0 have been finished either as individual work or in collaboration with the team if a question came up.
+
+Within the session, we were also able to put together all parts within the wiki documentation.
+
+---
+
+**Open goals**<br>
+The chapter *Transactions between branches* within the wiki document specifying the version management still remains to be finished. We decided to postpone this chapter until the actual branches exist in the GitHub project, which we plan to do on Thursday.
+
+Also, as mentioned in the original planning goals from Monday, we need to handle the distribution and creation of as many iterations as possible within the given timeframe.
+
+---
+**Attendance protocol**<br>
+<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
+
+
+## Meeting #8 - 01/12/2022
+
+_Duration: xh (17:30-)_
+
+
+**Table of contents**<br>
+```
+1. PLACEHOLDER
+2. Attendance Protocol
+```
+
+**PLACEHOLDER TITLE**<br>
+
+---
+
+**Attendance protocol**<br>
+<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro García Chacón, Andrés Castellanos Cantos
