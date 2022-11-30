@@ -104,34 +104,35 @@ Based on the descriptions of each functional requirement to be completed in each
 
 #### 7.1 Server Application
 
-| FR # | UC #    | Description            | Prio | R   | A   | D   | I   | T   | Total |
+| FR # | UC #    | Description            | Prio | R   | A   | D   | I   | T   |Total |
 |------|-------|-----------------------------|------|-----|-----|-----|-----|-----|------|
-| FR.1 | UC.1     | Login               |  1   |     |     |     |     |     |      |
-| FR.2 | UC.2     | Managing a business entry       |  2   |     |     |     |     |     |      |
-| FR.3 | UC.3     | Access a business entry       |  3   |     |     |     |     |     |      |
-| FR.4 | UC.4     | Pilgrim Stage Information       |  3   |     |     |     |     |     |      |
-| FR.5 | UC.5     | Use the comments feature       |  4   |     |     |     |     |     |      |
-| FR.6 | UC.6     | Managing a blog           |  5   |     |     |     |     |     |      |
-| FR.7 | UC.7     | Make Offers to Pilgrims      |  5   |     |     |     |     |     |      |
+| FR.1 | UC.1     | Login               |  1   | 2   | 3   |  8  | 12  |  3  |  28  |
+| FR.2 | UC.2     | Managing a business entry       |  2   | 3   | 4   | 10  | 14  |  4  |  35  |
+| FR.3 | UC.3     | Access a business entry       |  3   | 3   | 3   |  8  | 11  |  3  |  28  |
+| FR.4 | UC.4     | Pilgrim Stage Information       |  3   | 3   | 3   |  8  | 11  |  3  |  28  |
+| FR.5 | UC.5     | Use the comments feature       |  4   | 1,6 | 2,5 |  3  |  4  |  2  | 13,1 |
+| FR.6 | UC.6     | Managing a blog           |  5   | 2,6 | 2,5 |  5  |  6  |  3  | 20,1 |
+| FR.7 | UC.7     | Make Offers to Pilgrims      |  5   | 2   | 2,5 |  5  |  6  |  3  | 18,5 |
+
 
 #### 7.2 Pilgrim's Client Application
 
-| FR # | UC #    | Description            | Prio | R   | A   | D  | I   | T   | Total |
+| FR # | UC #    | Description            | Prio | R   | A   | D  | I   | T   | Total|
 |------|-------|-----------------------------|------|-----|-----|----|-----|-----|------|
-| FR.1 | UC.1     | Login               |  1   |     |     |    |     |     |      |
-| FR.3 | UC.3     | Access a business entry       |  3   |     |     |    |     |     |      |
-| FR.4 | UC.4     | Pilgrim Stage Information       |  3   |     |     |    |     |     |      |
-| FR.5 | UC.5     | Use the comments feature       |  4   |     |     |    |     |     |      |
-| FR.6 | UC.6     | Managing a blog           |  5   |     |     |    |     |     |      |
+| FR.1 | UC.1     | Login               |  1   | 2   | 2   | 8  | 10  | 3   | 25   |
+| FR.3 | UC.3     | Access a business entry       |  3   | 2   | 3   | 7  | 11  | 2,4 | 25,4 |
+| FR.4 | UC.4     | Pilgrim Stage Information       |  3   | 2   | 3   | 7  | 11  | 3   | 26   |
+| FR.5 | UC.5     | Use the comments feature       |  4   | 1   | 1   | 3  |  4  | 1,4 | 10,4 |
+| FR.6 | UC.6     | Managing a blog           |  5   | 1   | 2   | 4  |  6  | 2,4 | 15,4 |
 
 #### 7.3 Business owner’s application
 
-| FR # | UC #    | Description            | Prio | R   | A   | D  | I   | T   | Total |
+| FR # | UC #    | Description            | Prio | R   | A   | D  | I   | T   |Total |
 |------|-------|-----------------------------|------|-----|-----|----|-----|-----|------|
-| FR.1 | UC.1     | Login               |  1   |     |     |    |     |     |      |
-| FR.2 | UC.2     | Managing a business entry       |  2   |     |     |    |     |     |      |
-| FR.5 | UC.5     | Use the comments feature       |  4   |     |     |    |     |     |      |
-| FR.7 | UC.7     | Make Offers to Pilgrims      |  5   |     |     |    |     |     |      |
+| FR.1 | UC.1     | Login               |  1   | 2   | 2   | 6  |  8  | 2   | 20   |
+| FR.2 | UC.2     | Managing a business entry       |  2   | 3   | 3   | 10 | 14  | 4   | 34   |
+| FR.5 | UC.5     | Use the comments feature       |  4   | 1   | 1   |  3 |  4  | 2   |  11  |
+| FR.7 | UC.7     | Make Offers to Pilgrims      |  5   | 1.6 | 2   |  4 |  6  | 2,4 |  16  |
 
 #### 7.4 Functional Grouping
 
