@@ -15,32 +15,32 @@ If any kind of patch does not change the functionality or relationship with othe
 
 So the distribution of versions expected for the project will be the following one: 
 
-#### 2.1 - Iteration 1: v 0.0.0 to v 0.1.0
+**2.1 - Iteration 1: v 0.0.0 to v 0.1.0**
 
 In the first iteration the “login” functionality will be implemented, so minor values will be changed by one unit. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
-#### 2.2 - Iteration 2: v 0.1.0 to v 0.2.0
+**2.2 - Iteration 2: v 0.1.0 to v 0.2.0**
 
 By the end of this iteration, the "Managing a business entry" will be implemented, as a result, we will increase the version value by one unit. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
-#### 2.3 - Iteration 3: v 0.2.0 to v 0.3.0
+**2.3 - Iteration 3: v 0.2.0 to v 0.3.0**
 
 In this iteration the team will be working on "Access to a business entry” functionality. Once this is implemented, we will increase the minor value by one unit. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
 
-#### 2.4 - Iteration 4: v 0.3.0 to v 0.4.0
+**2.4 - Iteration 4: v 0.3.0 to v 0.4.0**
 
 In the fourth iteration, the “Pilgrims Stage information" will be implemented, and minor values will be increased by one unit. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
-#### 2.5 - Iteration 5: v 0.4.0 to v 0.5.0
+**2.5 - Iteration 5: v 0.4.0 to v 0.5.0**
 
 In this iteration, the team will work on ”Use the comments feature”implementation. The minor value will be incremented by one unit. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
-#### 2.6 - Iteration 6: v 0.5.0 to v 0.6.0
+**2.6 - Iteration 6: v 0.5.0 to v 0.6.0**
     
 For this iteration the team will be working on the “Managing a blog” feature. By the end of this stage, the minor value will be incremented by one unit. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
-#### 2.7 - Iteration 7: v 0.6.0 to v 0.7.0
+**2.7 - Iteration 7: v 0.6.0 to v 0.7.0**
 
 This will be the last iteration and the “Make offers to Pilgrims” feature will be finished at the end of the iteration. We will increase the minor value by one unit as well. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
