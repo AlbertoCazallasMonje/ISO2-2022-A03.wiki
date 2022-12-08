@@ -1,11 +1,11 @@
 **Welcome to the Wiki page of our team project!**
 
-The following pages will specify the working methodology used to fulfill the given work assignment.<br>
+The following pages will specify the working methodology used to fulfil the given work assignment.<br>
 <br>
 
 ## The Team
 
-Our team consists of three people.
+Our team consists of five people.
 
 - 👤 [Alberto Cazallas Monje](mailto:Alberto.Cazallas@alu.uclm.es)<br>
 - 👤 [Marvin Schmidt](mailto:Marvin.Schmidt@alu.uclm.es)<br>
