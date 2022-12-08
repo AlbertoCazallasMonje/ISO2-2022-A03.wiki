@@ -16,11 +16,11 @@ Our team consists of five people.
 
 
 ## Development Tools
-⚙️ [Eclipse IDE 2022‑12](https://www.eclipse.org/downloads/)
-⚙️ [Visual Paradigm 17.0](https://www.visual-paradigm.com/)
-⚙️ [Docs - Colaboratory documents](https://docs.google.com/document)
-⚙️ [Excel - Spreadsheets](https://www.microsoft.com/es-es/microsoft-365/excel)
-⚙️ [Sheets - Colaboratory spreadsheets](https://docs.google.com/spreadsheets)
+⚙️ [Eclipse IDE 2022‑12](https://www.eclipse.org/downloads/)<br>
+⚙️ [Visual Paradigm 17.0](https://www.visual-paradigm.com/)<br>
+⚙️ [Docs - Colaboratory documents](https://docs.google.com/document)<br>
+⚙️ [Excel - Spreadsheets](https://www.microsoft.com/es-es/microsoft-365/excel)<br>
+⚙️ [Sheets - Colaboratory spreadsheets](https://docs.google.com/spreadsheets)<br>
 
 ## References
 
