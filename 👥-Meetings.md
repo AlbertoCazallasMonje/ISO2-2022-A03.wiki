@@ -485,19 +485,21 @@ Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro
 
 ## Meeting #8 - 01/12/2022
 
-_Duration: xh (17:30-)_
+_Duration: 2h (17:30-19:30)_
 
 
 **Table of contents**<br>
 ```
-1. PLACEHOLDER
+1. Configuration of development environment
 2. Attendance Protocol
 ```
 
-**PLACEHOLDER TITLE**<br>
+**Configuration of development environment**<br>
+During this session, part of the extraordinary meetings we agreed on, we focussed on establishing a starting point for the upcoming work in **Eclipse** and **VisualParadigm**. Within the team, the ressources from CampusVirtual, as well as former documentation by Andrés were used to discuss on how we should be configuring the Eclipse project using Maven.
+
+Due to various issues, such as misunderstandings within Eclipse and intermittent internet failure within the UCLM library, we have concluded that the work we begun today needs to be finished individually at home. Andrés agreed to finish the creation of our Maven project and upload it to GitHub, such that we would be able to clone it for use in the next session.
 
 ---
 
 **Attendance protocol**<br>
-<br>
-Alberto Cazallas Monje, Marvin Schmidt, Alejandro García Chacón, Andrés Castellanos Cantos
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
