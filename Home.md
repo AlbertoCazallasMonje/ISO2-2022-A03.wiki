@@ -1,7 +1,6 @@
 **Welcome to the Wiki page of our team project!**
 
-The following pages will specify the working methodology used to fulfil the given work assignment.<br>
-<br>
+The following pages will specify the working methodology used to fulfil the given work assignment. As specified, the hand-in date for this project is on the 22nd of December 2022. The task is classified as "handed in" with a final e-mail sent to the lecturer.
 
 ## The Team
 
