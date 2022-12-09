@@ -1,6 +1,16 @@
-## Self-Assessment
+Assessments on the group work and the subject in order to reflect on the contents, as well as goals achieved during the course.
 
-Assessments on the group work and the subject. The following questions should be answered ** by each member of the group**:
+## Self-Assessment as a group
+
+- Workflow as a team
+
+**TODO**
+
+---
+
+## Individual Self-Assessment 
+
+These assessment texts are to be written by each member of the team individually.
 
 - Which individual score would I give myself and why? 
 - What have I learned? In which way did I improve as a software engineer?  
@@ -22,11 +32,5 @@ Assessments on the group work and the subject. The following questions should be
 **TODO**
 
 ### Self-Assessment, Andrés Castellanos Cantos
-
-**TODO**
-
-### Group Assessment
-
-Also, the workflow within the team in general should be evaluated by the entire team.
 
 **TODO**
