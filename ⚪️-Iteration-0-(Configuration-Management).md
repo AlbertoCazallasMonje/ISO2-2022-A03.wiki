@@ -45,24 +45,20 @@ For this iteration the team will be working on the “Managing a blog” feature
 This will be the last iteration and the “Make offers to Pilgrims” feature will be finished at the end of the iteration. We will increase the minor value by one unit as well. If any kind of error or change is suggested on testing phase, the patch value will be incremented as many times as errors found. 
 
 
-## 3 - Transactions between branches
-
-**TODO**
-
-## 4 - Versions of classes
+## 3 - Versions of classes
 
 The team has decided that the version of each class of the project will be decided by the sub-team which is in charge of that concrete iteration. This number must follow the rules that have been established on point 2 second paragraph. 
 
 By doing this, we can control not only the version of the general project but also the version of each class. So if any minor change is applied to any class, we would update its minor value and also the patch value of the general project. 
 
 
-## 5 - Specify Versions of VPP Files
+## 4 - Specify Versions of VPP Files
 
 The team has decided that the version of the visual paradigm files will match the version of the class. 
 
 Even if the change is not fully represented in the use case diagram (as this change could be something more specific of the code), we can make sure that we are tracking properly the changes that are being done to the classes and give us the opportunity to think if the change makes sense. 
  
-## 6 - Releases plan
+## 5 - Releases plan
 We plan to do 3 different releases:
 * Alpha version.<br>This will have almost all functionalities, but we expect errors in this version. The first version will be 1.0.1-alpha, and it is going to be released 20th of December.
 * Beta version.<br>This will have all functionalities working, we can expect small errors in this version. The first version will be 1.0.2-beta, and it is going to be released 21st of December.
