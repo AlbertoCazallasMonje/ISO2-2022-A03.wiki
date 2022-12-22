@@ -503,3 +503,117 @@ Due to various issues, such as misunderstandings within Eclipse and intermittent
 
 **Attendance protocol**<br>
 Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
+
+
+## Meeting #9 - 13/12/2022
+
+_Duration: 1h (18:30-19:30)_
+
+
+**Table of contents**<br>
+```
+1. General Notes
+2. Planning of work distribution
+3. Attendance Protocol
+```
+
+**General notes**<br>
+This meeting was carried out excluding Marvin Schmidt due to sickness. The contents of this meeting los are based on the communicated information by Andrés.
+
+---
+
+**Planning of work distribution**<br>
+The general task we've solved during this meeting is figuring out how to structure ourselves while working on the seven iterations of our UDP plan. Generally, each use case requires a Visual Paradigm file, in which we first develop a requirements diagram (only with the requirement requested for each one), the use case diagrams (very simple, with an actor and what it does). ), the analysis diagram and the class diagram. From this we will generate the code that will be uploaded to each GitHub branch.
+
+Since not everyone knows how to handle Visual Paradigm well, we plan to hold the next meeting online, so everyone is able to share their screens and solve any issues that arise.  This decision has been made due to the short time margin we have regarding when the last iteration ends. In case of questions about the usage of Visual Paradigm, we agree to collect them to send them to Ismael.
+
+The work to be done will be worked on in different teams, as seen below:
+
+1. Login: Alejandro Garcia Chacon
+2. Managing a business entry: Marvin
+3. Access to business entry: Alberto
+4. Pilgrim Stage Information: Andres
+5. Use comments: Alejandro Duran
+6. Managing a blog: Andres
+7. Make offers: Alberto or Alejandro Duran
+
+The iterations will be worked on simultaneously in order to cope with our tight schedule.
+
+---
+
+**Attendance protocol**<br>
+Alberto Cazallas Monje, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
+
+
+## Meeting #10 - 14/12/2022
+
+_Duration: 1h30min (18:30-20:00)_
+
+
+**Table of contents**<br>
+```
+1. General Notes
+2. Attendance protocol
+```
+
+**General Notes**<br>
+Within this meeting, we spent the available time on creating the respective use cases within Visual Paradigm, Eclipse and GitHub. As mentioned in the former meeting log, we've used the Visual Paradigm files of Andrés as reference. Andrés also gave us guidance on how to work with Visual Paradigm, wherever needed.
+
+Marvin only attended this meeting for the first hour of the meeting.
+
+---
+
+**Attendance protocol**<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
+
+
+## Meeting #11 - 15/12/2022
+
+_Duration: 2h (18:30-20:30)_
+
+
+**Table of contents**<br>
+```
+1. General Notes
+2. Attendance protocol
+```
+
+**General Notes**<br>
+Just as in the former meeting, this scheduled meeting was fully utilized to work on the remaining iterations and related tasks.
+
+Marvin only attended this meeting for the first 30 minutes of the meeting.
+
+---
+
+**Attendance protocol**<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
+
+
+## Meeting #12 - 21/12/2022
+
+_Duration: 1h30min (20:00-21:30)_
+
+
+**Table of contents**<br>
+```
+1. Checking completion of the group work
+2. Self-Evaluation as a group
+3. Attendance protocol
+```
+
+**Checking completion of the group work**<br>
+As this meeting marks the last reunion of our working group, we first wanted to make sure that all left-over tasks have been completed. While doing this, we compared the example GitHub repository with our present one and noted down points we wanted to fix before our hand-in.
+
+Due to the absence of Marvin during the two former meetings, we came to the conclusion that he takes on the responsibilities of completing the left over documentation tasks, such as the creation of the Iteration wikis and the "Quality Control Characteristics" explanations.
+
+We also checked our results from the theoretical work to be handed in alongside the laboratory project. During this, we noticed that the task description in the PDF states a different form of the hand-in as we had previously assumed and therefore reformatted our hand-ins to match it.
+
+---
+
+**Self-Evaluation as a group**<br>
+Using a collaborative web document, we formulated and discussed the contents of our Self-Evaluation text as bullet points. The proceedings from this work are to be formatted and added to the wiki later on by Marvin.  
+
+---
+
+**Attendance protocol**<br>
+Alberto Cazallas Monje, Marvin Schmidt, Alejandro Durán De La Morena, Alejandro García Chacón, Andrés Castellanos Cantos
